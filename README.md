@@ -1,5 +1,7 @@
 ![SQL Sales Analytics — portfolio cover](./assets/cover.svg)
 
+[English version](./README.en.md)
+
 <div align="center">
 
 <sub>SALES ANALYTICS · 04 · RUSLAN RAZUDALOV</sub>
