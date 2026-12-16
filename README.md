@@ -87,8 +87,3 @@
 - [GameDev Product Analytics](https://github.com/RuslanRoff/gamedev-product-analytics)
 - [Power BI Financial Dashboard](https://github.com/RuslanRoff/power-bi-financial-dashboard)
 - [E-commerce Unit Economics](https://github.com/RuslanRoff/ecommerce-unit-economics)
-
-
-## Predictive Analytics
-
-[Демонстрационный прогноз продаж](./predictive_analytics/README.md) на синтетических данных.
